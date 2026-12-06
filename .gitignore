@@ -1,0 +1,22 @@
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+go.work.sum
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Coverage and wiki source
+coverage.html
+coverage.out
+wiki/
+.ai/
+.cursor/
