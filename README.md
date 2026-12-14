@@ -12,7 +12,7 @@ The same thresholds, profiles, and result rules are implemented in [php-langid](
 
 ## langid family
 
-- [go-langid](https://github.com/RumenDamyanov/go-langid) — Go 1.25+ (this module)
+- [go-langid](https://github.com/RumenDamyanov/go-langid) — Go 1.26+ (this module)
 - [php-langid](https://github.com/RumenDamyanov/php-langid) — PHP 8.3+
 - [rust-langid](https://github.com/RumenDamyanov/rust-langid) — Rust crate
 
@@ -28,7 +28,7 @@ Profiles for 52 languages are built from public-domain Universal Declaration of 
 
 ## Install
 
-Go 1.25 or newer.
+Go 1.26 or newer.
 
 ```bash
 go get go.rumenx.com/langid

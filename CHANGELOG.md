@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Require Go 1.26 or newer. `golang.org/x/text` v0.45.0 sets that minimum, so CI tests Go 1.26.10 and 1.27.3.
+
 ## [0.1.0-beta.1] - 2026-12-06
 
 ### Added
