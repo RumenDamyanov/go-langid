@@ -4,7 +4,7 @@
 
 | Version | Go | Supported |
 | --- | --- | --- |
-| 0.1.x | 1.25+ | Yes |
+| 0.1.x | 1.26+ | Yes |
 
 ## What this module reads
 
